@@ -77,8 +77,9 @@ Pre-2020
 **Python**
 
 2025 - 2026
+* Solutions to medium and hard-rated [LeetCode problems](https://github.com/LongReach/coding-challenges). No cheating!
 * A program for generating and solving [Sudoku puzzles](https://github.com/LongReach/sudoku)
-* [API for pulling stock/ETF/options time-series data from Interactive Brokers](https://github.com/LongReach/stock-and-options-analyzer), for analysis by automated trading strategy systems.
+* [API for pulling stock/ETF/options time-series data from Interactive Brokers](https://github.com/LongReach/stock-and-options-analyzer), for analysis by automated trading strategy systems
 * A program for [generating book reviews](https://github.com/LongReach/claude-book-reviews) via Claude API, made in collaboration with Claude Code
 
 2020 - 2022
