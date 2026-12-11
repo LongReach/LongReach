@@ -31,7 +31,7 @@ Over my career, I've worked on (from most to least recent):
 
 ## Skills
 
-![](images/HowSoftwareIsMade.jpg)
+![](../images/HowSoftwareIsMade.jpg)
 
 See [main page](../README.md) for links to public code repositories.
 
